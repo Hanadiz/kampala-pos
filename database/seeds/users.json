@@ -1,0 +1,25 @@
+
+
+[
+  {
+    "name": "Admin Owner",
+    "email": "owner@kampala.pos",
+    "password": "admin123",
+    "role": "owner",
+    "store_id": 1
+  },
+  {
+    "name": "Jane Manager",
+    "email": "manager@kampala.pos",
+    "password": "manager123",
+    "role": "manager",
+    "store_id": 1
+  },
+  {
+    "name": "Tom Cashier",
+    "email": "cashier@kampala.pos",
+    "password": "cashier123",
+    "role": "cashier",
+    "store_id": 1
+  }
+]

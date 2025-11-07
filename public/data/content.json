@@ -1,0 +1,12 @@
+{
+  "en": {
+    "login": "Login",
+    "sales": "Today's Sales",
+    "low_stock": "Low Stock"
+  },
+  "lg": {
+    "login": "Yingira",
+    "sales": "Ez'olunaku",
+    "low_stock": "Ebyuma ebitono"
+  }
+}

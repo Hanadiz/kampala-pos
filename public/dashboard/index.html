@@ -1,0 +1,9 @@
+<!-- public/dashboard/index.html -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+  <div class="card border-l-4 border-green-600">
+    <h3 class="text-sm text-gray-500">Today's Sales</h3>
+    <p class="text-3xl font-bold text-green-600" x-text="formatUGX(dailySales)"></p>
+  </div>
+</div>
+<h2 class="text-xl font-bold mt-8 mb-4">Low Stock Alerts</h2>
+<div id="lowStock" hx-get="/api/inventory/low" hx-trigger="load"></div>

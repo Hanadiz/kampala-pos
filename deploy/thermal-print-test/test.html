@@ -1,0 +1,41 @@
+
+
+<!-- deploy/thermal-print-test/test.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Thermal Print Test</title>
+  <meta charset="utf-8">
+  <style>
+    @media print {
+      @page { margin: 0; size: 80mm auto; }
+      body { font-family: monospace; font-size: 10pt; width: 80mm; padding: 5mm; }
+    }
+    pre { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+<pre>
+KAMPALA SUPERMARKET
+Plot 12, Nakasero Road
+Kampala, Uganda
+Tel: +256 700 000 000
+TIN: 1000000000
+
+--------------------------------
+Date: 2025-11-06 20:11
+Cashier: Admin Owner
+
+1 x Rwenzori Water     UGX 1,500
+1 x Nile Special       UGX 4,000
+--------------------------------
+TOTAL:                 UGX 5,500
+Cash:                  UGX 6,000
+Change:                UGX   500
+
+Thank you!
+Powered by Kampala POS
+</pre>
+<button onclick="window.print()">Print Receipt</button>
+</body>
+</html>

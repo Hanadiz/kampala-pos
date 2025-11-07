@@ -1,0 +1,8 @@
+<!-- public/transactions/index.html -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+  <div class="lg:col-span-2">
+    <input id="scanner" placeholder="Scan barcode..." class="w-full p-4 text-xl border rounded scanner-active">
+    <div id="products" class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6"></div>
+  </div>
+  <div hx-get="/public/components/cart-drawer.html" hx-trigger="load"></div>
+</div>

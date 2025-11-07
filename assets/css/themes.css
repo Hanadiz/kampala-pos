@@ -1,0 +1,28 @@
+
+
+/* assets/css/themes.css */
+.dark {
+  --primary: #34d399;
+  --secondary: #fbbf24;
+  --accent: #a78bfa;
+  --danger: #f87171;
+  --success: #34d399;
+}
+
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+.dark .card {
+  @apply bg-gray-800 border border-gray-700;
+}
+.dark .btn-primary {
+  @apply bg-[var(--primary)] hover:bg-green-500;
+}
+.dark input, .dark select {
+  @apply bg-gray-700 border-gray-600 text-white;
+}
+
+.ugx::before {
+  content: 'UGX ';
+  @apply font-bold text-green-700 dark:text-green-400;
+}

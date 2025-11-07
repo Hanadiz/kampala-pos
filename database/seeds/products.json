@@ -1,0 +1,18 @@
+
+
+[
+  {
+    "name": "Coca Cola 500ml",
+    "barcode": "1000003",
+    "price": 2000,
+    "stock": 120,
+    "category": "Beverages"
+  },
+  {
+    "name": "Bread 400g",
+    "barcode": "3000002",
+    "price": 3500,
+    "stock": 60,
+    "category": "Groceries"
+  }
+]

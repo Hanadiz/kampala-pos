@@ -1,0 +1,88 @@
+
+
+import { ROLES } from './roles.js';
+
+export const PERMISSIONS = {
+  // Sales
+  VIEW_SALES: 'view_sales',
+  CREATE_SALE: 'create_sale',
+  VOID_SALE: 'void_sale',
+
+  // Inventory
+  VIEW_INVENTORY: 'view_inventory',
+  EDIT_INVENTORY: 'edit_inventory',
+  RESTOCK: 'restock',
+  ADJUST_STOCK: 'adjust_stock',
+
+  // Products
+  MANAGE_PRODUCTS: 'manage_products',
+  CREATE_PRODUCT: 'create_product',
+  EDIT_PRODUCT: 'edit_product',
+  DELETE_PRODUCT: 'delete_product',
+
+  // Users
+  MANAGE_USERS: 'manage_users',
+  CREATE_USER: 'create_user',
+  EDIT_USER: 'edit_user',
+  DELETE_USER: 'delete_user',
+
+  // Reports
+  VIEW_REPORTS: 'view_reports',
+  EXPORT_DATA: 'export_data',
+
+  // Settings
+  MANAGE_SETTINGS: 'manage_settings',
+  VIEW_LOGS: 'view_logs',
+  RUN_BACKUP: 'run_backup'
+};
+
+export const ROLE_PERMISSIONS = {
+  [ROLES.OWNER]: [
+    PERMISSIONS.VIEW_SALES,
+    PERMISSIONS.CREATE_SALE,
+    PERMISSIONS.VOID_SALE,
+    PERMISSIONS.VIEW_INVENTORY,
+    PERMISSIONS.EDIT_INVENTORY,
+    PERMISSIONS.RESTOCK,
+    PERMISSIONS.ADJUST_STOCK,
+    PERMISSIONS.MANAGE_PRODUCTS,
+    PERMISSIONS.CREATE_PRODUCT,
+    PERMISSIONS.EDIT_PRODUCT,
+    PERMISSIONS.DELETE_PRODUCT,
+    PERMISSIONS.MANAGE_USERS,
+    PERMISSIONS.CREATE_USER,
+    PERMISSIONS.EDIT_USER,
+    PERMISSIONS.DELETE_USER,
+    PERMISSIONS.VIEW_REPORTS,
+    PERMISSIONS.EXPORT_DATA,
+    PERMISSIONS.MANAGE_SETTINGS,
+    PERMISSIONS.VIEW_LOGS,
+    PERMISSIONS.RUN_BACKUP
+  ],
+  [ROLES.MANAGER]: [
+    PERMISSIONS.VIEW_SALES,
+    PERMISSIONS.CREATE_SALE,
+    PERMISSIONS.VOID_SALE,
+    PERMISSIONS.VIEW_INVENTORY,
+    PERMISSIONS.EDIT_INVENTORY,
+    PERMISSIONS.RESTOCK,
+    PERMISSIONS.ADJUST_STOCK,
+    PERMISSIONS.MANAGE_PRODUCTS,
+    PERMISSIONS.CREATE_PRODUCT,
+    PERMISSIONS.EDIT_PRODUCT,
+    PERMISSIONS.VIEW_REPORTS
+  ],
+  [ROLES.CASHIER]: [
+    PERMISSIONS.VIEW_SALES,
+    PERMISSIONS.CREATE_SALE
+  ],
+  [ROLES.DEVELOPER]: [
+    PERMISSIONS.VIEW_LOGS,
+    PERMISSIONS.RUN_BACKUP,
+    PERMISSIONS.VIEW_REPORTS
+  ]
+};
+
+export function hasPermission(userRole, permission) {
+  return ROLE_PERMISSIONS[userRole]?.includes(permission) || false;
+}

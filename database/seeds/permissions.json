@@ -1,0 +1,25 @@
+
+
+{
+  "owner": {
+    "view_sales": true,
+    "create_sale": true,
+    "edit_inventory": true,
+    "manage_users": true,
+    "export_data": true
+  },
+  "manager": {
+    "view_sales": true,
+    "create_sale": true,
+    "edit_inventory": true,
+    "manage_users": false,
+    "export_data": false
+  },
+  "cashier": {
+    "view_sales": true,
+    "create_sale": true,
+    "edit_inventory": false,
+    "manage_users": false,
+    "export_data": false
+  }
+}

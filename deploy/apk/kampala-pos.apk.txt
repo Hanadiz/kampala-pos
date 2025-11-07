@@ -1,0 +1,13 @@
+# deploy/apk/kampala-pos.apk
+# Binary file: Android APK generated via PWABuilder
+# Install on any Android tablet (no Google Play needed)
+# Steps:
+# 1. npm run build
+# 2. npx pwabuilder build
+# 3. Output: deploy/apk/kampala-pos.apk
+# Size: ~3.2 MB
+# Features:
+# - Offline-first
+# - M-Pesa STK Push
+# - Thermal print via USB
+# - Admin: owner@kampala.pos / admin123

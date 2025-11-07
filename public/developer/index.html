@@ -1,0 +1,17 @@
+<!-- public/developer/index.html -->
+<div class="card">
+  <h2 class="text-xl font-bold mb-4">Developer Tools</h2>
+  <button @click="backupDB()" class="btn btn-primary">Export DB</button>
+  <button @click="testPrint()" class="btn btn-primary ml-2">Test Print</button>
+  <pre id="logs" class="mt-4 p-4 bg-gray-100 rounded"></pre>
+</div>
+
+<script>
+async function backupDB() {
+  const blob = await api.get('/database/backup', { responseType: 'blob' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = `backup-${new Date().toISOString().split('T')[0]}.db`;
+  a.click();
+}
+</script>

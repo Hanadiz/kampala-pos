@@ -1,0 +1,7 @@
+
+
+{
+  "owner": { "view_sales": true, "edit_inventory": true, "manage_users": true },
+  "manager": { "view_sales": true, "edit_inventory": true, "manage_users": false },
+  "cashier": { "view_sales": true, "edit_inventory": false, "manage_users": false }
+}

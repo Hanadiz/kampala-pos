@@ -1,0 +1,11 @@
+<!-- public/components/navbar.html -->
+<nav class="bg-green-700 text-white p-4 shadow-lg">
+  <div class="container mx-auto flex justify-between items-center">
+    <h1 class="text-xl font-bold">Kampala POS</h1>
+    <div class="flex items-center gap-4">
+      <span x-text="user?.name"></span>
+      <span class="badge" x-text="cartCount"></span>
+      <button @click="logout()">Logout</button>
+    </div>
+  </div>
+</nav>

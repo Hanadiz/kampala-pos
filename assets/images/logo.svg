@@ -1,0 +1,8 @@
+<!-- assets/images/logo.svg -->
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10 20C10 15 14 10 20 10C26 10 30 15 30 20C30 25 26 30 20 30C14 30 10 25 10 20Z" fill="#10b981"/>
+  <path d="M35 10H45L40 30H30L35 10Z" fill="#10b981"/>
+  <path d="M50 10H60V15H55V18H60V23H55V25H60V30H50V10Z" fill="#10b981"/>
+  <text x="70" y="25" font-family="system-ui" font-weight="bold" font-size="18" fill="#10b981">KAMPALA</text>
+  <text x="70" y="35" font-family="system-ui" font-size="12" fill="#6b7280">POS</text>
+</svg>

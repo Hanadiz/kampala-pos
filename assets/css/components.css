@@ -1,0 +1,32 @@
+
+
+/* assets/css/components.css */
+.product-card {
+  @apply card overflow-hidden cursor-pointer;
+}
+.product-card img {
+  @apply w-full h-48 object-cover transition-transform duration-300 hover:scale-105;
+}
+.cart-item {
+  @apply flex justify-between items-center p-3 border-b;
+}
+.cart-item button {
+  @apply text-red-600 hover:text-red-800;
+}
+.modal {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden;
+}
+.modal.active {
+  @apply flex;
+}
+.modal-content {
+  @apply bg-white rounded-xl p-6 max-w-md w-full mx-4;
+}
+.toast {
+  @apply fixed bottom-6 right-6 z-50 p-4 rounded-lg shadow-2xl text-white transition-all duration-300 opacity-0 translate-y-4;
+}
+.toast.show {
+  @apply opacity-100 translate-y-0;
+}
+.toast.success { @apply bg-green-600; }
+.toast.error { @apply bg-red-600; }
